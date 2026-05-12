@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI Product Intelligence Platform
 
-## Getting Started
+AI-native product system that transforms fragmented organizational signals into prioritized roadmap decisions, PRDs, and product mockups.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🧠 What this project does
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+This system helps product teams answer one core question:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+> What should we build next?
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+It does this by:
 
-## Learn More
+- ingesting signals from tools like Jira, Zendesk, and customer interviews
+- clustering them into product opportunities
+- prioritizing them based on business impact
+- generating AI-powered PRDs
+- generating low-fidelity product mockups
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🚀 Key capabilities
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Opportunity detection from raw product signals
+- AI-driven prioritization engine
+- Explainable roadmap recommendations
+- Automated PRD generation
+- Mockup & UX concept generation
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🧱 System concept
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Signals → AI Clustering → Opportunity Detection → Prioritization → PRD → Mockups → Execution
+
+---
+
+## 🎯 Goal of this project
+
+To demonstrate how AI can compress the product development lifecycle from:
+
+> weeks of manual synthesis  
+to  
+> structured, explainable, AI-assisted decision systems
+
+---
+
+## 👤 Author
+
+Built as a portfolio project to demonstrate AI Product Management and systems thinking skills.
